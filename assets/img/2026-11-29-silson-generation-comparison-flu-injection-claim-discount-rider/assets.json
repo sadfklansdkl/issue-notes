@@ -1,0 +1,13 @@
+{"hero": {"type": "commons", "file": "File:Jeju National University Hospital 2.JPG"},
+ "photos": [
+   {"type": "screenshot", "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976084", "highlight": "선택형 할인특약", "site": "대한민국 정책브리핑"}
+ ],
+ "hero_prompt": "English. Photorealistic wide shot of an empty outpatient treatment room in a small Korean clinic: a padded recliner chair beside a metal IV drip stand with a clear fluid bag, a folded blanket, white tiled floor, cool blue early-morning light through frosted window blinds, low camera angle from the doorway. No text, no letters, no logos, no brand names, no people, no faces.",
+ "cards": [
+   {"type": "numbers", "title": "독감 주사 실손 환급", "rows": [
+     ["4세대 10만원 주사", "약 7만원", "비중증 비급여 본인부담 30%"],
+     ["5세대 10만원 주사", "약 5만원", "비중증 비급여 본인부담 50%"],
+     ["독감 비급여 주사 보험금", "1253억원", "2025년, 헤럴드경제"],
+     ["물리치료·주사제 빼면 할인", "약 15~20%", "1세대 기준, 비즈니스워치"]
+   ]}
+ ]}
