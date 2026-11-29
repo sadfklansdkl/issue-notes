@@ -1,0 +1,8 @@
+{"hero": {"type": "commons", "file": "File:20150319국민연금 본사 건물68.jpg"},
+ "photos": [
+   {"type": "screenshot", "url": "https://nps.or.kr/elctcvlcpt/comm/getOHAC0000M5.do?menuId=MN26000006", "highlight": "신청하기", "site": "국민연금공단"}
+ ],
+ "hero_prompt": "English. A Korean freelancer's small home studio desk at dusk seen from above at an angle, an open paper envelope with a blank bill form, a calculator and a ceramic piggy bank, cool blue window light mixed with a warm desk lamp. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "연금 보험료 지원", "rows": [["소득 기준", "80만원 미만", "지역가입자 신고 월 소득"], ["지원 비율", "50%", "월 최대 3만7950원"], ["지원 기간", "최대 12개월", "1인당 생애 기준"], ["올해 보험료율", "9.5%", "작년 9%, 2033년 13%"]]}
+ ]}
