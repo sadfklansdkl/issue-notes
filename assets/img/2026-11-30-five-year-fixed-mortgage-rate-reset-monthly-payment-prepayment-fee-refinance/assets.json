@@ -1,0 +1,13 @@
+{"hero": {"type": "commons", "file": "File:Kookmin Bank Sanbon Intersection Branch 20240722.jpg"},
+ "photos": [
+   {"type": "screenshot", "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148934567", "highlight": "온라인 갈아타기", "site": "정책브리핑"}
+ ],
+ "hero_prompt": "English. A stack of printed Korean-style bank loan statements and a calculator on a bank counter under cool fluorescent light, seen from directly above, muted blue and grey palette. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "주담대 금리 지금", "rows": [
+     ["5년 고정형", "4.32~6.30%", "5대 은행, 11월 27일"],
+     ["6개월 변동형", "4.53~6.59%", "5대 은행, 11월 27일"],
+     ["10월 신규 코픽스", "3.62%", "전달보다 0.19%p 상승"],
+     ["수수료 면제", "대출 3년 뒤", "금소법 적용 금융회사"]
+   ]}
+ ]}
