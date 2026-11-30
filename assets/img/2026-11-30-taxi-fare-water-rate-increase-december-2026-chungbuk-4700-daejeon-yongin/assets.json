@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:Kakao Taxi in Daejeon with license plates removed.jpg"},
+ "photos": [],
+ "hero_prompt": "English. A row of Korean mid-size taxis waiting at a rainy bus-terminal taxi stand at dusk, wet asphalt reflecting orange roof lights, shot low from the curb with a wide lens, cool blue and amber palette. No text, no letters, no logos, no brand names, no readable license plates, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "연말 공공요금 인상", "rows": [
+     ["충북 택시 기본", "4700원", "12/19부터, 기존 4000원"],
+     ["대전 택시 기본", "4800원", "11/1 시행, 기존 4300원"],
+     ["용인 상수도(t)", "480원", "12월 부과분, 기존 460원"],
+     ["용인 하수도(t)", "780원", "12월 부과분, 기존 700원"]
+   ]}
+ ]}
