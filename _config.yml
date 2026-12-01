@@ -10,3 +10,12 @@ plugins:
   - jekyll-seo-tag
 permalink: /:year/:month/:day/:title/
 timezone: Asia/Seoul
+author:
+  name: 생활 이슈 노트
+  url: https://sadfklansdkl.github.io/issue-notes/about/
+logo: /assets/logo.png
+defaults:
+  - scope: { path: "google01c1b23f47f0f77b.html" }
+    values: { sitemap: false }
+exclude:
+  - "assets/img/*/assets.json"
