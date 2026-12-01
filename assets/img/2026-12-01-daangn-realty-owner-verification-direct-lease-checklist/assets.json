@@ -1,0 +1,14 @@
+{"hero": {"type": "commons", "file": "File:Wide view of Nowon-gu Apartment buildings.jpg"},
+ "photos": [
+   {"type": "screenshot", "url": "https://realty.daangn.com/guides/direct-trade/house/borrow", "highlight": "등기사항증명서 확인하기", "site": "당근부동산"},
+   {"type": "screenshot", "url": "https://news.seoul.go.kr/citybuild/?p=527971", "highlight": "부동산거래관리시스템", "site": "서울시"}
+ ],
+ "hero_prompt": "English. Street-level view of a row of low-rise Korean multi-family villa buildings on a quiet residential lane at dusk, warm window lights, a closed apartment front door with a digital keypad lock in the foreground, cool blue evening tones, wide angle. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "직거래 전 숫자", "rows": [
+     ["등기부 열람", "700원", "당근부동산 직거래 가이드"],
+     ["신고 대상 보증금", "6천만원 초과", "또는 월세 30만원 초과·서울시"],
+     ["임대차 신고 기한", "30일", "계약 체결일부터·서울시"],
+     ["지연 신고 과태료", "최대 30만원", "거짓 신고 100만원·서울시"]
+   ]}
+ ]}
