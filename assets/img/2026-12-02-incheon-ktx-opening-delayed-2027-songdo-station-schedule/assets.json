@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:Songdo Station in Yeonsu-gu, Incheon (20240713) - 02.jpg"},
+ "photos": [],
+ "hero_prompt": "English. A modern elevated suburban railway station platform in a Korean coastal city at blue hour, empty tracks curving toward high-rise apartments in the distance, cool blue and amber station lights, low wide angle from the platform edge. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "인천발 KTX 숫자", "rows": [
+     ["사업 기간 연장 요청", "2027-06-30", "기존 2026-12-31, 국가철도공단"],
+     ["새로 놓는 선로", "3.19㎞", "수인선~경부고속선"],
+     ["송도역→부산", "2시간 20~30분", "보도마다 다름"],
+     ["총사업비", "5762억원", "서울신문 11-10"]
+   ]}
+ ]}
