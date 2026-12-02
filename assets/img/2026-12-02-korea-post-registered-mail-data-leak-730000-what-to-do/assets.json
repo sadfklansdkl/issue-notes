@@ -1,0 +1,13 @@
+{"hero": {"type": "commons", "file": "File:Korea Post Jangan-dong Post Office.jpg"},
+ "photos": [
+   {"type": "screenshot", "url": "https://www.epost.go.kr/main.retrieveNoticeContent.comm?news_seq_no=2695&targetRow=1&searchKey=&searchWrd=", "highlight": "개인정보 유출에 따른 주의 안내", "site": "인터넷우체국"}
+ ],
+ "hero_prompt": "English. A red Korean street mailbox standing on a quiet residential sidewalk at dusk, cool blue evening light, low camera angle, shallow depth of field, a stack of sealed envelopes on top. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "우체국 등기 유출", "rows": [
+     ["유출 규모", "73만여 명", "인터넷우체국 공지"],
+     ["대상 기간", "11월 17~24일", "배달 중 등기 일부"],
+     ["문의", "1588-1300", "우편고객센터"],
+     ["신고", "118·112·1332", "개인정보침해·경찰·금감원"]
+   ]}
+ ]}
