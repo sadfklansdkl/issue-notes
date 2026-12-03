@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:Republic of Korea capitol.jpg"},
+ "photos": [],
+ "hero_prompt": "English. A quiet Korean factory floor locker room at dawn, a single hard hat and a folded work jacket resting on a steel bench, cool blue window light, wide angle, documentary style. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "정년연장 법안 요약", "rows": [
+     ["2029년 법정 정년", "61세", "이후 2년마다 1세씩"],
+     ["2037년 법정 정년", "65세", "경향신문 12-02"],
+     ["1968년생", "60세+재고용 1년", "경향신문 12-02"],
+     ["1973년생부터", "65세", "국회 통과 전 법안"]
+   ]}
+ ]}
