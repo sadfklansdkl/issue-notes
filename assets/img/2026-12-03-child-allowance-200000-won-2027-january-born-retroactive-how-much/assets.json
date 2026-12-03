@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:Ministry of Health and Welfare(South Korea).JPG"},
+ "photos": [],
+ "hero_prompt": "English. A neatly folded pastel baby blanket and a small knitted baby hat resting on a white crib mattress beside a window with soft overcast morning light, shot from a high angle, muted mint and cream palette, shallow depth of field. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "2027년생 받는 돈", "rows": [
+     ["아동기본수당 월", "20만원", "우대지역 30만원 · 복지부"],
+     ["0~1세 가정양육", "월 30만원 더", "가정보육 가산금"],
+     ["아이맞이 첫째", "1,000만원", "둘째 1,200만 · 셋째 1,500만"],
+     ["기준 출생일", "2027.1.1", "7월 시행 · 1~6월생 소급"]
+   ]}
+ ]}
