@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:Ministry of Land, Infrastructure, and Transport(South Korea).JPG"},
+ "photos": [],
+ "hero_prompt": "English. A narrow residential alley in a Korean city at dusk, rows of small three-story brick multi-family villas with lit windows and external gas meters, a few potted plants by doorways, cool blue evening light, eye-level wide shot. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "2027 청년월세 지원", "rows": [
+     ["소득 기준", "274만원", "올해 154만원 · 세계일보"],
+     ["지원액", "월 최대 20만원", "2년 · 이투데이"],
+     ["소득공제", "없어짐", "올해 30% · 서울경제"],
+     ["예산", "2694억원", "올해 1300억원 · 국토부"]
+   ]}
+ ]}
