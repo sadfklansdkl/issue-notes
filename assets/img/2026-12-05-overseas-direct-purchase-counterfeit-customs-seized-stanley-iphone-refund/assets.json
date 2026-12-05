@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:2025-10-22 06.09.10 Incheon Airport Regional Customs.jpg"},
+ "photos": [],
+ "hero_prompt": "English. A stack of opened brown international parcel boxes on a stainless steel inspection table in a bright warehouse, an insulated tumbler and an old smartphone partially unwrapped from bubble wrap, cool white fluorescent overhead light, shallow depth of field, top-down 45-degree angle. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "직구 짝퉁 감정 결과", "rows": [
+     ["위조 의심 전체", "55.5%", "2만9530건 중 1만6405건"],
+     ["스탠리 텀블러", "97.3%", "409건 중 398건"],
+     ["구형 아이폰", "75.6%", "997건 중 754건"],
+     ["짝퉁 판매 가격", "정가 10~35%", "인천세관 2026년 1~10월"]
+   ]}
+ ]}
