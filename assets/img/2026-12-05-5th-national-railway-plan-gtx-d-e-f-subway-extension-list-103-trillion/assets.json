@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:GTX-A Class A702.jpg"},
+ "photos": [],
+ "hero_prompt": "English. A modern Korean commuter rail viaduct curving through outer suburban apartment districts at early dawn, cool blue light, wide aerial perspective, empty tracks, construction cranes in the distance. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "5차 철도망 수립안", "rows": [
+     ["신규사업 전체", "103.6조원", "4차 43조원의 2.4배"],
+     ["GTX-D·E·F 신설", "21.6조원", "세계일보 12-05"],
+     ["수도권", "35.9조원", "GTX 포함"],
+     ["비수도권", "53.7조원", "5극3특 40.3조 등"]
+   ]}
+ ]}
