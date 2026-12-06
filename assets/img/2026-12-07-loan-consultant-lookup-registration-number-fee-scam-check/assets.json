@@ -1,0 +1,6 @@
+{"hero": {"type": "screenshot", "url": "https://www.loanconsultant.or.kr/loan_main.do", "highlight": "통합 조회", "site": "대출성 금융상품판매대리·중개업자 통합조회"},
+ "photos": [],
+ "hero_prompt": "A Korean person's hand holding a smartphone next to a printed loan consultation business card on an office reception counter, flat fluorescent light, slightly tilted framing. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "대출상담사 조회", "rows": [["조회에 필요한 것", "등록번호+성명", "통합조회 사이트"], ["고객이 내는 수수료", "0원", "받으면 안 됨"], ["신고 전화", "1332", "금융감독원"], ["대부업 최고금리", "연 20%", "2021.7.7 이후 계약"]]}
+ ]}
