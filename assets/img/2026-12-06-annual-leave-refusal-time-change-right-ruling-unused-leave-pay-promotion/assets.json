@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:Ministry of Employment & Labor (South Korea).JPG"},
+ "photos": [],
+ "hero_prompt": "English. A quiet Korean office corridor at dusk in late December, empty desks seen through glass partitions, cool blue window light mixed with warm ceiling lamps, wide shot from low angle. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "연차 알아 둘 숫자", "rows": [
+     ["1년 80% 출근", "15일", "근로기준법 제60조 1항"],
+     ["가산 포함 한도", "25일", "3년 이상 2년마다 +1일"],
+     ["사용촉진 1차 통지", "6개월 전", "끝나기 전 기준 10일 안 서면"],
+     ["19일 반려 뒤 5일 결근", "정직 1개월", "서울행정법원 행정11부"]
+   ]}
+ ]}
