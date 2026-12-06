@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:ATM Hyosung Seoul.jpg"},
+ "photos": [],
+ "hero_prompt": "English. A row of bank ATMs in a quiet Seoul subway station passage at night, cool fluorescent light, shot from a low side angle, one screen glowing blue. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "계좌 정지 대처 숫자", "rows": [
+     ["이의제기 심사", "5영업일", "금감원 은행권 절차 (2026-05)"],
+     ["자료 보완 시 연장", "5·3영업일", "파이낸셜뉴스 2026-05-03"],
+     ["피싱 돈 입금 정지", "14만2512건", "5대 은행 2023~2026 상반기"],
+     ["사기이용계좌 지정", "2~3개월", "정지·거래 제한, 노컷뉴스"]
+   ]}
+ ]}
