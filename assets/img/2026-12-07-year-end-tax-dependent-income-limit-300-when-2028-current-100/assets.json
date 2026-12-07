@@ -1,0 +1,11 @@
+{"hero": {"type": "commons", "file": "File:South Korea National Tax Service(NTS).jpg"},
+ "photos": [],
+ "hero_prompt": "English. Close-up of an older Korean-style apartment entrance hallway at dusk, a pair of elderly person's slippers and a young adult's sneakers side by side on a stone floor, warm amber ceiling light, shallow depth of field, documentary photo. No text, no letters, no logos, no brand names, no real people's faces.",
+ "cards": [
+   {"type": "numbers", "title": "부양가족 소득기준", "rows": [
+     ["2027년 1월 정산", "100만원", "근로만 총급여 500만원"],
+     ["2028년 초 정산", "300만원", "근로만 총급여 750만원"],
+     ["공적연금 부모", "516만→812만", "연 총연금액 기준(매일신문)"],
+     ["공제액", "150만원", "1명당, 그대로"]
+   ]}
+ ]}
